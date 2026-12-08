@@ -1061,7 +1061,7 @@ section {
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr repeat(2, 0.8fr);
+  grid-template-columns: 1.4fr repeat(3, 0.8fr);
   gap: 40px;
 }
 .footer p {
@@ -1104,6 +1104,15 @@ section {
   border-top: 1px solid var(--line);
   color: var(--grey-2);
   font-size: 13.5px;
+}
+.footer-base a {
+  color: var(--silver);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--line-2);
+}
+.footer-base a:hover {
+  color: #fff;
 }
 
 /* ───────── reveal ───────── */
