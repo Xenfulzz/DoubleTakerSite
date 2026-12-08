@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#050505" />
+    <title>Download DoubleTake</title>
+    <meta name="description" content="Download DoubleTake for Chrome or Opera and follow the step-by-step install guide." />
+    <link rel="canonical" href="https://doubletaker.app/download/" />
+    <meta property="og:title" content="Download DoubleTake" />
+    <meta property="og:description" content="Get DoubleTake for Chrome and install it in under a minute." />
+    <meta property="og:image" content="https://doubletaker.app/img/og.jpg" />
+    <link rel="icon" href="/favicon.png" />
+    <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/css/dt.css" />
+  </head>
+  <body data-zip="/releases/doubletake-1.0.1.zip" data-version="1.0.1" data-store="">
+    <a class="sr-only" href="#main">Skip to content</a>
+
+    <header class="nav" id="nav">
+      <div class="nav-in">
+        <a class="brand" href="/" aria-label="DoubleTake home"><img src="/logo-light.png" alt="" width="40" height="40" /><span class="wordmark">DoubleTake</span></a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="/#features">Features</a>
+          <a href="/#how">How it works</a>
+          <a href="/download/" aria-current="page">Download</a>
+          <a href="/#faq">FAQ</a>
+        </nav>
+        <a class="btn btn-primary btn-sm nav-cta" href="#install">Install guide</a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu"><span></span></button>
+      </div>
+      <div class="nav-menu" id="navMenu">
+        <a href="/#features">Features</a>
+        <a href="/#how">How it works</a>
+        <a href="/download/">Download</a>
+        <a href="/#faq">FAQ</a>
+        <a class="btn btn-primary" href="#install">Install guide</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ═════════ DOWNLOAD ═════════ -->
+      <section class="dl-hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container">
+          <img class="dl-logo" src="/logo-light.png" alt="DoubleTake" width="104" height="104" />
+          <h1 class="dl-title" id="dlTitle">Your DoubleTake experience starts here.</h1>
+          <p class="dl-sub" id="dlSub" aria-live="polite">Preparing your download…</p>
+
+          <div class="countdown glass" id="countdown" role="timer" aria-label="Download countdown">
+            <svg class="ring" viewBox="0 0 260 260" aria-hidden="true">
+              <circle class="track" cx="130" cy="130" r="120" />
+              <circle class="prog" id="ringProg" cx="130" cy="130" r="120" />
+            </svg>
+            <div class="num" id="cdNum" aria-hidden="true"><span>3</span></div>
+            <svg class="check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+            <span class="warn" aria-hidden="true">!</span>
+          </div>
+
+          <div class="dl-actions">
+            <a class="btn btn-primary btn-lg" id="dlAgain" href="/releases/doubletake-1.0.1.zip" download hidden>
+              <svg viewBox="0 0 24 24" style="transform: none"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" /></svg>Download again
+            </a>
+            <button class="btn btn-primary btn-lg" id="dlRetry" type="button" hidden>Try again</button>
+            <a class="btn btn-glass btn-lg" id="toGuide" href="#install" hidden>Install it now ↓</a>
+            <a class="btn btn-primary btn-lg" id="storeBtn" href="" target="_blank" rel="noopener" hidden>Add to Chrome</a>
+          </div>
+          <div class="dl-file" id="dlFile">
+            <span>Version <b>1.0.1</b></span>
+            <span>For <b>Chrome 116+</b>, <b>Opera</b>, Edge and Brave</span>
+            <span id="dlSize" hidden>Size <b></b></span>
+          </div>
+          <noscript>
+            <p class="notice glass">JavaScript is off, so the download won't start by itself. <a href="/releases/doubletake-1.0.1.zip" download>Download DoubleTake v1.0.1</a>, then follow the steps below.</p>
+          </noscript>
+          <p class="notice glass" id="manualNote">
+            <b>This is a manual install.</b> DoubleTake isn't on the Chrome Web Store yet, so your browser won't install or update it by itself. Follow the six steps below. It takes about a minute.
+          </p>
+        </div>
+      </section>
+
+      <!-- ═════════ INSTALL GUIDE ═════════ -->
+      <section class="sec" id="install" style="padding-top: 40px">
+        <div class="container">
+          <div class="sec-head center">
+            <span class="eyebrow rv">Install guide</span>
+            <h2 class="h2 rv">Six steps.<br /><span class="silver-text">About a minute.</span></h2>
+          </div>
+
+          <ol class="guide" style="list-style: none; padding: 0; margin: 0">
+            <!-- 01 -->
+            <li class="gstep glass rv">
+              <span class="gnum" aria-hidden="true">01</span>
+              <div class="gcopy">
+                <span class="k">Extract DoubleTake</span>
+                <h3>Unpack your download.</h3>
+                <p>Find the DoubleTake zip file you just downloaded, usually in your <b>Downloads</b> folder.</p>
+                <div class="os">
+                  <div><b>Windows</b>Right-click the zip, choose <b>Extract All…</b>, pick where to put it, then click <b>Extract</b>.</div>
+                  <div><b>Mac</b>Double-click the zip. A DoubleTake folder appears next to it.</div>
+                </div>
+                <p>Remember where the extracted folder is. You'll choose it in step 4, so keep it somewhere you won't delete it.</p>
+              </div>
+              <div class="ill-wrap">
+                <div class="ill zip-ill" aria-hidden="true">
+                  <div class="it">
+                    <svg viewBox="0 0 64 64"><path d="M16 6h22l12 12v40H16z" /><path d="M38 6v12h12" /><path d="M30 14h4M30 20h4M30 26h4M30 32h4" /><rect x="27" y="38" width="10" height="10" rx="2" /></svg>
+                    <span>doubletake-1.0.1.zip</span>
+                  </div>
+                  <div class="arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></div>
+                  <div class="it">
+                    <svg viewBox="0 0 64 64"><path d="M6 16a4 4 0 0 1 4-4h14l6 6h24a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z" /><path d="M6 24h52" /></svg>
+                    <span>doubletake-1.0.1<br /><small style="color: var(--grey)">folder</small></span>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 02 -->
+            <li class="gstep glass rv">
+              <span class="gnum" aria-hidden="true">02</span>
+              <div class="gcopy">
+                <span class="k">Open your browser's extensions page</span>
+                <h3>Open your extensions.</h3>
+                <div class="browser-pick" role="group" aria-label="Your browser">
+                  <button type="button" class="on" data-browser="chrome" data-url="chrome://extensions" aria-pressed="true">Chrome</button>
+                  <button type="button" data-browser="opera" data-url="opera://extensions" aria-pressed="false">Opera</button>
+                </div>
+                <p>Paste this into the address bar and press Enter. Browsers don't let websites open this page for you, so copy it. Edge and Brave also accept <code>chrome://extensions</code>.</p>
+                <div class="copy-row">
+                  <code id="extUrl">chrome://extensions</code>
+                  <button class="btn btn-glass" type="button" id="copyBtn" data-copy="chrome://extensions">Copy URL</button>
+                </div>
+              </div>
+              <div class="ill-wrap">
+                <div class="ill" aria-hidden="true">
+                  <div class="ill-bar">
+                    <span class="dots"><i></i><i></i><i></i></span>
+                    <span class="url" style="box-shadow: 0 0 0 2px #fff"><svg class="s" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" /><path d="M20 20l-4-4" /></svg><span class="ill-url">chrome://extensions</span><span style="margin-left: auto; color: var(--grey)">↵</span></span>
+                  </div>
+                  <div class="ill-body">
+                    <div class="ext-head"><b>Extensions</b><span class="grow"></span><span class="devmode">Developer mode <span class="sw"></span></span></div>
+                    <div class="ext-card" style="opacity: 0.5"><svg class="s" viewBox="0 0 24 24" style="width: 34px; height: 34px"><path d="M20 12h-2a2 2 0 1 1 0-4h2V4h-4a2 2 0 1 1-4 0H8v4a2 2 0 1 1 0 4v4h4a2 2 0 1 0 4 0h4z" /></svg><div class="t"><b>Your other extensions</b><small>Listed here</small></div></div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 03 -->
+            <li class="gstep glass rv">
+              <span class="gnum" aria-hidden="true">03</span>
+              <div class="gcopy">
+                <span class="k">Enable Developer Mode</span>
+                <h3>Switch on Developer Mode.</h3>
+                <p>Find the <b>Developer mode</b> switch in the <b>top-right corner</b> of the Extensions page and turn it on. Three new buttons appear underneath, including <b>Load unpacked</b>.</p>
+                <p class="muted" style="font-size: 14.5px">Developer mode is how Chrome installs extensions from a folder on your computer. You can turn it off again later, and DoubleTake will keep working.</p>
+              </div>
+              <div class="ill-wrap">
+                <div class="ill" aria-hidden="true">
+                  <div class="ill-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url ill-url">chrome://extensions</span></div>
+                  <div class="ill-body">
+                    <div class="ext-head"><b>Extensions</b><span class="grow"></span><span class="devmode hi">Developer mode <span class="sw on" id="devSw"></span></span></div>
+                    <div class="ext-actions"><span>Load unpacked</span><span>Pack extension</span><span>Update</span></div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 04 -->
+            <li class="gstep glass rv">
+              <span class="gnum" aria-hidden="true">04</span>
+              <div class="gcopy">
+                <span class="k">Load DoubleTake</span>
+                <h3>Install DoubleTake.</h3>
+                <p>Click <b>Load unpacked</b>, then select the extracted DoubleTake folder and click <b>Select Folder</b>.</p>
+                <div class="important">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 8v5M12 16h.01" /></svg>
+                  <span>Choose the <b>folder that contains manifest.json</b>, not the zip file. Your browser can't load a zip. If you see a folder inside a folder, open it until you see manifest.json.</span>
+                </div>
+                <p>DoubleTake then appears in your extensions list.</p>
+              </div>
+              <div class="ill-wrap">
+                <div class="ill" aria-hidden="true">
+                  <div class="ill-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">Select the extension directory</span></div>
+                  <div class="ill-body files">
+                    <div class="file bad"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" /><path d="M14 3v4h4" /><path d="M11 7h2M11 10h2M11 13h2" /></svg>doubletake-1.0.1.zip<span class="tag">Not this</span></div>
+                    <div class="file good"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>doubletake-1.0.1<span class="tag">Select this folder</span></div>
+                    <div class="file inner"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" /><path d="M14 3v4h4" /></svg>manifest.json</div>
+                    <div class="file inner"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>content, icons, popup…</div>
+                  </div>
+                  <div class="ill-body" style="padding-top: 0">
+                    <div class="ext-actions"><span class="hi">Load unpacked</span><span class="dim">Pack extension</span><span class="dim">Update</span></div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 05 -->
+            <li class="gstep glass rv">
+              <span class="gnum" aria-hidden="true">05</span>
+              <div class="gcopy">
+                <span class="k">Pin the extension</span>
+                <h3>Keep DoubleTake close.</h3>
+                <p>Click the <b>puzzle-piece icon</b> in Chrome's toolbar, find <b>DoubleTake</b>, and click the <b>pin</b> next to it. In Opera, use the <b>cube icon</b> in the toolbar instead. DoubleTake's icon then stays in your toolbar, where you can set your display name.</p>
+              </div>
+              <div class="ill-wrap">
+                <div class="ill" aria-hidden="true" style="min-height: 200px">
+                  <div class="ill-bar">
+                    <span class="dots"><i></i><i></i><i></i></span>
+                    <span class="url">ome.tv</span>
+                    <span class="tb">
+                      <i class="hi"><svg viewBox="0 0 24 24"><path d="M20 12h-2a2 2 0 1 1 0-4h2V4h-4a2 2 0 1 1-4 0H8v4a2 2 0 1 1 0 4v4h4a2 2 0 1 0 4 0h4z" /></svg></i>
+                    </span>
+                  </div>
+                  <div class="menu-ill">
+                    <div class="h">Extensions</div>
+                    <div class="ext-row">
+                      <img src="/logo-light.png" alt="" />DoubleTake
+                      <span class="pin"><svg class="s" viewBox="0 0 24 24"><path d="M9 4h6l-1 6 3 3H7l3-3zM12 13v7" /></svg></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 06 -->
+            <li class="rv">
+              <div class="done-card glass">
+                <span class="gnum" aria-hidden="true">06</span>
+                <img src="/logo-light.png" alt="" />
+                <h3 class="h2" style="font-size: clamp(32px, 4.4vw, 56px)">You're ready for a DoubleTake.</h3>
+                <p class="lede" style="text-align: center">That's it. Open DoubleTake, invite your friend and enjoy.</p>
+                <div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center">
+                  <a class="btn btn-primary btn-lg" href="https://ome.tv" target="_blank" rel="noopener">Open OmeTV</a>
+                  <a class="btn btn-glass btn-lg" href="/">Back to home</a>
+                </div>
+                <p class="muted" style="font-size: 14px; margin: 6px 0 0">Already on OmeTV? Reload the page once so the DoubleTake panel appears.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"><img src="/logo-light.png" alt="" width="40" height="40" /><span class="wordmark">DoubleTake</span></a>
+            <p>Two friends, one camera. A free Chrome extension that brings you and a friend onto OmeTV together.</p>
+          </div>
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="/#features">Features</a></li>
+              <li><a href="/#how">How it works</a></li>
+              <li><a href="/download/">Download</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="/privacy/">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© 2026 DoubleTake. All rights reserved.</span>
+          <span>DoubleTake is independent and not affiliated with or endorsed by OmeTV.</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="/js/dt.js" defer></script>
+    <script src="/js/download.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#050505" />
+    <title>DoubleTake — Two friends. One camera.</title>
+    <meta name="description" content="DoubleTake is a free Chrome extension that combines your webcam and your friend's into a single camera on OmeTV. Your friend joins from any browser with a link." />
+    <link rel="canonical" href="https://doubletaker.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DoubleTake" />
+    <meta property="og:title" content="DoubleTake — Two friends. One camera." />
+    <meta property="og:description" content="Combine your webcam and your friend's into one camera on OmeTV. Your friend joins with a link." />
+    <meta property="og:url" content="https://doubletaker.app/" />
+    <meta property="og:image" content="https://doubletaker.app/img/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/logo-light.png" />
+    <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/css/dt.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "DoubleTake",
+        "applicationCategory": "BrowserApplication",
+        "operatingSystem": "Chrome",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+        "description": "Chrome extension that combines two friends' webcams and microphones into one camera on OmeTV."
+      }
+    </script>
+  </head>
+  <body>
+    <a class="sr-only" href="#main">Skip to content</a>
+
+    <header class="nav" id="nav">
+      <div class="nav-in">
+        <a class="brand" href="/" aria-label="DoubleTake home"><img src="/logo-light.png" alt="" width="40" height="40" /><span class="wordmark">DoubleTake</span></a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="/download/">Download</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a class="btn btn-primary btn-sm nav-cta" href="/download/">Get DoubleTake</a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu"><span></span></button>
+      </div>
+      <div class="nav-menu" id="navMenu">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="/download/">Download</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-primary" href="/download/">Get DoubleTake</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ═════════ HERO ═════════ -->
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow rv">The duo camera for OmeTV</span>
+            <h1 class="display rv" style="--d: 80ms">Two friends.<br /><span class="silver-text">One camera.</span></h1>
+            <p class="lede rv" style="--d: 160ms">DoubleTake combines your webcam and your friend's into a single camera experience on OmeTV. Strangers get you both in one seamless view.</p>
+            <div class="cta rv" style="--d: 240ms">
+              <a class="btn btn-primary btn-lg" href="/download/">Get DoubleTake <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+              <a class="btn btn-glass btn-lg" href="#showcase">Learn more</a>
+            </div>
+            <div class="hero-meta rv" style="--d: 320ms">
+              <span><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>Free</span>
+              <span><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>No account</span>
+              <span><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>Friend joins with a link</span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="photo hero-photo rv-img">
+              <img src="/img/photos/hero-friends.jpg" alt="Two friends laughing together in front of a laptop" width="1600" height="1800" fetchpriority="high" />
+            </div>
+            <div class="hero-float panel rv" style="--d: 400ms">
+              <img src="/img/product/panel.png" alt="The DoubleTake panel showing the combined camera that strangers see" width="624" height="760" />
+            </div>
+            <span class="hero-float chip pill rv" style="--d: 520ms"><span class="live-dot"></span>Duo mode on</span>
+            <span class="hero-float chip2 pill rv" style="--d: 600ms">You + your friend, one camera</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═════════ PRODUCT SHOWCASE ═════════ -->
+      <section class="sec showcase" id="showcase">
+        <div class="container">
+          <div class="sec-head center">
+            <span class="eyebrow rv">The product</span>
+            <h2 class="h2 rv">Everything strangers see.<br /><span class="silver-text">Under your control.</span></h2>
+            <p class="lede rv">DoubleTake builds the camera and microphone OmeTV sends, live in your browser. What you see in the preview is exactly what goes out.</p>
+          </div>
+
+          <div class="device rv-img">
+            <div class="device-screen">
+              <div class="bezel">
+                <img src="/img/product/dashboard-camera.png" alt="The DoubleTake camera editor showing two webcams combined side by side, with layout presets and output settings" width="2560" height="1600" loading="lazy" />
+              </div>
+            </div>
+            <div class="device-base" aria-hidden="true"></div>
+          </div>
+
+          <div class="callouts">
+            <div class="callout glass rv"><span class="k">Live preview</span><b>The real outgoing camera</b><p>Drag, resize, zoom and crop each person right on the preview.</p></div>
+            <div class="callout glass rv" style="--d: 90ms"><span class="k">Layouts</span><b>Twelve ways to share the frame</b><p>Side by side, stacked, 60/40 to 80/20, floating window, picture-in-picture, bubble or custom.</p></div>
+            <div class="callout glass rv" style="--d: 180ms"><span class="k">Output</span><b>Shaped for OmeTV</b><p>Pick the aspect ratio and quality, from data-saving to HD.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="container"><div class="divider"></div></div>
+
+      <!-- ═════════ HOW IT WORKS ═════════ -->
+      <section class="sec" id="how">
+        <div class="container">
+          <div class="sec-head">
+            <span class="eyebrow rv">How it works</span>
+            <h2 class="h2 rv">Getting started<br /><span class="silver-text">is simple.</span></h2>
+          </div>
+
+          <div class="steps">
+            <article class="step">
+              <div class="step-copy">
+                <span class="step-num rv">01</span>
+                <h3 class="h3 rv">Open DoubleTake</h3>
+                <p class="rv">Open OmeTV in Chrome or Opera. The DoubleTake panel appears on the page. Switch on Duo mode to start a session.</p>
+              </div>
+              <div class="step-visual rv-img">
+                <div class="crop" style="position: absolute; inset: 0">
+                  <img src="/img/product/panel-top.png" alt="DoubleTake panel with the Duo mode switch turned on" loading="lazy" />
+                </div>
+              </div>
+            </article>
+
+            <article class="step">
+              <div class="step-copy">
+                <span class="step-num rv">02</span>
+                <h3 class="h3 rv">Invite your friend</h3>
+                <p class="rv">Press Invite a friend to copy your private link, then send it however you like. Each link opens a room only the two of you can join.</p>
+              </div>
+              <div class="step-visual rv-img">
+                <div class="photo" style="position: absolute; inset: 0">
+                  <img src="/img/photos/webcam-chat.jpg" alt="" loading="lazy" />
+                </div>
+                <div class="invite-card glass">
+                  <div class="row"><img src="/logo-light.png" alt="" /><b class="wordmark" style="font-size: 22px">DoubleTake</b></div>
+                  <div class="linkbox"><span>doubletake.doubletake.workers.dev/join/#7k2m…</span><em>Copied</em></div>
+                  <small>Your friend opens it in any browser. Nothing to install.</small>
+                </div>
+              </div>
+            </article>
+
+            <article class="step">
+              <div class="step-copy">
+                <span class="step-num rv">03</span>
+                <h3 class="h3 rv">Connect together</h3>
+                <p class="rv">Both webcams combine into one camera, ready to use with OmeTV. Strangers see and hear you both, and your friend sees and hears them too.</p>
+              </div>
+              <div class="step-visual rv-img">
+                <div class="photo" style="position: absolute; inset: 0">
+                  <img src="/img/photos/side-by-side.jpg" alt="Two different people appearing side by side on a computer screen" loading="lazy" />
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═════════ FEATURES ═════════ -->
+      <section class="sec" id="features" style="padding-top: 0">
+        <div class="container">
+          <div class="sec-head">
+            <span class="eyebrow rv">Features</span>
+            <h2 class="h2 rv">Built for two.</h2>
+            <p class="lede rv">Every part of the camera and microphone you send is yours to shape.</p>
+          </div>
+
+          <div class="features">
+            <div class="feat glass f-photo rv">
+              <div class="photo"><img src="/img/photos/video-call.jpg" alt="Friends enjoying a video call together" loading="lazy" /></div>
+              <div class="txt">
+                <h3>One camera. Both of you.</h3>
+                <p>Strangers see a single camera with you and your friend in it, and hear both microphones mixed together.</p>
+              </div>
+            </div>
+
+            <div class="feat glass f-shot rv" style="--d: 90ms">
+              <h3>Your look, your layout.</h3>
+              <p>Zoom, pan, crop, mirror, rounded corners, borders and backgrounds, per person.</p>
+              <div class="shot"><img src="/img/product/appearance.png" alt="DoubleTake appearance settings" loading="lazy" /></div>
+            </div>
+
+            <div class="feat glass f-wide rv">
+              <div style="display: grid; gap: 12px">
+                <h3>Two microphones. One clean mix.</h3>
+                <p>Set what the stranger hears and what you hear separately, for each person. Mute, adjust and watch the levels, with a limiter so nothing clips.</p>
+                <div class="tags"><span>Volume up to 200%</span><span>Mute for stranger</span><span>Mute just for you</span><span>Mic selection</span></div>
+              </div>
+              <div class="shot"><img src="/img/product/dashboard-audio.png" alt="DoubleTake audio mixer with a channel for each person" loading="lazy" /></div>
+            </div>
+
+            <div class="feat glass f-small rv">
+              <svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z" /><path d="M9 12l2 2 4-4" /></svg>
+              <h3>Private duo rooms</h3>
+              <p>Every invite opens its own room, protected by secret keys. Video goes directly between you, encrypted.</p>
+            </div>
+            <div class="feat glass f-small rv" style="--d: 90ms">
+              <svg class="ic" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z" /></svg>
+              <h3>Shared controls</h3>
+              <p>If you allow it, your friend can press Next or Stop and read and type in the chat.</p>
+            </div>
+            <div class="feat glass f-small rv" style="--d: 180ms">
+              <svg class="ic" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z" /></svg>
+              <h3>Simple setup</h3>
+              <p>No account and no sign-up. Install, open OmeTV, send a link.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═════════ BOTH OF YOU ═════════ -->
+      <section class="sec" style="padding-top: 0">
+        <div class="container">
+          <div class="sec-head">
+            <span class="eyebrow rv">On every device</span>
+            <h2 class="h2 rv">Two people.<br /><span class="silver-text">Two full experiences.</span></h2>
+            <p class="lede rv">It's not screen sharing. You and your friend each get your own view and your own controls.</p>
+          </div>
+
+          <div class="duo-stage">
+            <div class="photo rv-img">
+              <img src="/img/photos/remote-friend.jpg" alt="A person on a laptop with their friend joining remotely on screen" loading="lazy" />
+              <div class="duo-photo-tag glass">
+                <span class="eyebrow" style="font-size: 12px">You</span>
+                <b style="font-size: 19px; color: #fff">On OmeTV, with the extension</b>
+                <span style="color: var(--silver); font-size: 15px">Run the panel, choose the layout, meet strangers.</span>
+              </div>
+            </div>
+            <div class="duo-side">
+              <div class="phone-wrap glass rv">
+                <div class="phone">
+                  <div class="scr"><img src="/img/product/join-phone.png" alt="Your friend's view on a phone: the stranger large, with their own controls" loading="lazy" /></div>
+                </div>
+              </div>
+              <div class="role glass rv" style="--d: 90ms">
+                <span class="k">Your friend</span>
+                <b>Any browser, just a link</b>
+                <p>Sees the stranger large, sets their own volumes, flips their camera, and reconnects by itself if the connection drops.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═════════ FAQ ═════════ -->
+      <section class="sec" id="faq" style="padding-top: 0">
+        <div class="container faq-grid">
+          <div class="sec-head" style="margin: 0">
+            <span class="eyebrow rv">FAQ</span>
+            <h2 class="h2 rv">Questions,<br /><span class="silver-text">answered.</span></h2>
+            <p class="lede rv">Something else? Read the <a href="/privacy/">privacy policy</a> for how data is handled.</p>
+          </div>
+          <div class="faq-list rv">
+            <details>
+              <summary>What is DoubleTake?<i></i></summary>
+              <div class="a"><p>DoubleTake is a Chrome extension for OmeTV. It combines your webcam and microphone with your friend's into one camera and one microphone, so strangers see and hear you both.</p></div>
+            </details>
+            <details>
+              <summary>How does Duo mode work?<i></i></summary>
+              <div class="a"><p>When Duo mode is on, DoubleTake gives OmeTV a combined camera built from both webcams in the layout you choose, plus a mix of both microphones. Turn it off and OmeTV goes back to using only your own camera.</p></div>
+            </details>
+            <details>
+              <summary>How do I invite my friend?<i></i></summary>
+              <div class="a"><p>Open OmeTV, then press <b>Invite a friend</b> in the DoubleTake panel. A private link is copied. Send it to your friend however you like. When they open it and allow their camera, you're connected.</p></div>
+            </details>
+            <details>
+              <summary>Does my friend need the extension?<i></i></summary>
+              <div class="a"><p>No. Only the person running OmeTV needs DoubleTake. Your friend opens the link in any modern browser on a phone, tablet or computer.</p></div>
+            </details>
+            <details>
+              <summary>How do I install DoubleTake?<i></i></summary>
+              <div class="a"><p>Go to the <a href="/download/">download page</a>. It downloads DoubleTake and walks you through installing it in Chrome step by step. This is a manual install of an unpacked extension. DoubleTake isn't on the Chrome Web Store yet.</p></div>
+            </details>
+            <details>
+              <summary>Which browsers does DoubleTake work with?<i></i></summary>
+              <div class="a"><p>Yes. It works in Google Chrome version 116 or newer, and in other Chromium-based browsers such as Opera, Microsoft Edge and Brave. Your friend can use any modern browser, including Safari on iPhone.</p></div>
+            </details>
+            <details>
+              <summary>Is DoubleTake free?<i></i></summary>
+              <div class="a"><p>Yes. DoubleTake is free, with no account and no sign-up.</p></div>
+            </details>
+            <details>
+              <summary>How do I fix camera permission issues?<i></i></summary>
+              <div class="a">
+                <p>Click the camera icon or the site settings icon on the left of the address bar, set Camera and Microphone to <b>Allow</b>, then reload the page. Do this on ome.tv for yourself, and on the invite page for your friend.</p>
+                <p>If the camera still doesn't show, close other apps that might be using it, such as video-call apps. On iPhone, also check Settings → Safari → Camera and Microphone.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═════════ FINAL CTA ═════════ -->
+      <section class="container">
+        <div class="final rv">
+          <div class="bgphoto"><img src="/img/photos/video-call.jpg" alt="" loading="lazy" /></div>
+          <div class="final-in">
+            <img class="mark" src="/logo-light.png" alt="" />
+            <h2 class="h2">Ready for a DoubleTake?</h2>
+            <p class="lede" style="text-align: center">Bring your friend. We'll handle the rest.</p>
+            <a class="btn btn-primary btn-lg" href="/download/">Get DoubleTake <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"><img src="/logo-light.png" alt="" width="40" height="40" /><span class="wordmark">DoubleTake</span></a>
+            <p>Two friends, one camera. A free Chrome extension that brings you and a friend onto OmeTV together.</p>
+          </div>
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="/#features">Features</a></li>
+              <li><a href="/#how">How it works</a></li>
+              <li><a href="/download/">Download</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="/privacy/">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© 2026 DoubleTake. All rights reserved.</span>
+          <span>DoubleTake is independent and not affiliated with or endorsed by OmeTV.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/dt.js" defer></script>
+  </body>
+</html>
