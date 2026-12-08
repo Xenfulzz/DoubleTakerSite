@@ -7,7 +7,7 @@ Source of [doubletaker.app](https://doubletaker.app), the website for **DoubleTa
 **© 2026 Xenfulz. All rights reserved.** This is proprietary work, not open source.
 The website's code, design, text, images, and the DoubleTake name and logo may not be copied,
 modified, forked, rebranded, redistributed or reused without written permission.
-See [LICENSE](LICENSE) for the full terms.
+See [LICENSE.txt](LICENSE.txt) for the full terms.
 
 Copies that break the licence will be reported, including with DMCA takedown notices.
 
