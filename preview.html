@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DoubleTake — Coming Soon</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #050505;
+  color: #fff;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow: hidden;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  background: #fff;
+  opacity: .035;
+  filter: blur(150px);
+  border-radius: 50%;
+}
+
+.content {
+  text-align: center;
+  padding: 30px;
+  position: relative;
+}
+
+.brand {
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+  margin-bottom: 75px;
+}
+
+.brand span { color: #777; }
+
+.tag {
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: #777;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(48px, 10vw, 90px);
+  letter-spacing: -5px;
+  line-height: 1;
+  margin: 0;
+  font-weight: 750;
+}
+
+h1 span {
+  color: #666;
+}
+
+.description {
+  color: #777;
+  font-size: 14px;
+  margin-top: 25px;
+  letter-spacing: .3px;
+}
+
+.line {
+  width: 35px;
+  height: 2px;
+  background: white;
+  margin: 35px auto;
+}
+
+.footer {
+  position: fixed;
+  bottom: 30px;
+  font-size: 10px;
+  color: #444;
+  letter-spacing: 2px;
+}
+</style>
+</head>
+<body>
+
+<div class="content">
+  <div class="brand">DoubleTake<span>.</span></div>
+
+  <div class="tag">Something new is coming</div>
+
+  <h1>Coming<br><span>Soon.</span></h1>
+
+  <div class="description">
+    A new way to connect. Two is better than one.
+  </div>
+
+  <div class="line"></div>
+</div>
+
+<div class="footer">DOUBLETAKE © 2026</div>
+
+</body>
+</html>
