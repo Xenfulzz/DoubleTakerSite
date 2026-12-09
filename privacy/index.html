@@ -34,12 +34,13 @@
       <div class="container">
         <article class="doc glass">
           <h1>Privacy policy</h1>
-        <p class="small">Last updated 8 December 2026</p>
+        <p class="small">Last updated 9 December 2026</p>
 
         <p>DoubleTake is a Chrome extension that combines two friends' webcams and microphones into one camera for Ome.tv. The friend joins through a web page. This policy explains what data DoubleTake handles. In short: there are no accounts, we never record or store video or audio, and we keep only what is needed to connect two friends.</p>
 
         <h2>Video and audio</h2>
         <p>Camera and microphone streams go directly between you and your friend over an encrypted WebRTC connection (DTLS-SRTP). When a direct connection isn't possible, for example on strict networks, the encrypted media is relayed through Cloudflare's TURN service, which cannot decrypt it. Video and audio are <b>never recorded or stored</b> by DoubleTake.</p>
+        <p><b>The stranger's video and audio.</b> While your friend is connected and you are matched with a stranger on Ome.tv, the stranger's video and audio are forwarded from your browser to your friend over the same encrypted connection, so your friend can see and hear who you're talking to. They go only to your friend, are not sent to the DoubleTake server, and are never recorded or stored.</p>
         <p>The combined camera and microphone are given to Ome.tv in your browser. What Ome.tv does with them is covered by Ome.tv's own privacy policy.</p>
 
         <h2>Data the DoubleTake server handles</h2>
@@ -47,24 +48,25 @@
           <li><b>Room ID and secret keys.</b> These are random values created when you make an invite link, used so that only you and the person you invite can join. They are deleted 12 hours after both people leave, and at most 7 days after the room was created. Closing or replacing a link deletes the room straight away.</li>
           <li><b>Display name</b> (optional). It is passed to your friend while you're connected and is not stored.</li>
           <li><b>Connection messages.</b> WebRTC setup messages are passed between the two of you and are not stored.</li>
-          <li><b>IP address.</b> Cloudflare, which hosts the server, processes IP addresses to deliver the service. To prevent abuse, DoubleTake keeps a one-way hash of your IP address in memory for a few minutes to limit how many rooms can be created. Cloudflare may keep short-lived operational logs (request time, path and status) for troubleshooting.</li>
+          <li><b>IP address.</b> Cloudflare, which hosts the server, processes IP addresses to deliver the service. To prevent abuse, DoubleTake keeps a one-way hash of your IP address in memory, used to limit how many invite rooms and connection-server requests can be made in a 10-minute window. It is never written to disk and is discarded when the server goes idle. Cloudflare may keep short-lived operational logs (request time, path and status) for troubleshooting.</li>
+          <li><b>STUN and TURN services.</b> To set up the connection between you and your friend, both browsers contact STUN servers run by Cloudflare (<code>stun.cloudflare.com</code>) and Google (<code>stun.l.google.com</code>). These servers see your IP address so they can tell your browser its public address. When a relay is needed, Cloudflare's TURN service also sees your IP address. Their handling of it is covered by Cloudflare's and Google's own privacy policies.</li>
         </ul>
         <p>The secret part of an invite link sits after the <code>#</code>, which browsers never send to any server when the page loads.</p>
 
         <h2>Data stored on your device</h2>
         <ul>
           <li>Your DoubleTake settings, such as layouts, volumes, display name and your current invite, are stored in your browser with <code>chrome.storage.local</code>.</li>
+          <li>On the page your friend opens, the name they type is saved in their own browser (<code>localStorage</code>) so they don't have to type it again. It is not stored on the server.</li>
         </ul>
 
         <h2>Ome.tv text chat</h2>
-        <p>If you allow your friend to see the chat, the chat lines are sent only to your friend over the same encrypted peer-to-peer connection. They are not sent to or stored on the DoubleTake server.</p>
+        <p>Chat sharing is on by default, and you can turn it off in the DoubleTake settings. While it is on and your friend is connected, the Ome.tv chat messages, both yours and the stranger's, are forwarded to your friend over the same encrypted peer-to-peer connection, and your friend can send messages into the chat. They are not sent to or stored on the DoubleTake server.</p>
 
         <h2>Extension permissions</h2>
         <ul>
           <li><b>Access to ome.tv:</b> to add the DoubleTake panel and provide the combined camera and microphone on Ome.tv only. DoubleTake runs on no other site.</li>
           <li><b>storage:</b> to save your settings on your device.</li>
-          <li><b>browsingData:</b> used only when you press "Log out of Ome.tv", to clear ome.tv's cookies and site storage. It is never used for any other site and never runs by itself.</li>
-        </ul>
+                  </ul>
 
         <h2>What we don't do</h2>
         <p>No accounts, no analytics or tracking, no ads, no selling or sharing of data, and no recording. DoubleTake does not read your browsing history or any site other than ome.tv.</p>
